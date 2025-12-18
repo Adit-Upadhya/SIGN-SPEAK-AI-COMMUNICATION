@@ -1,0 +1,7 @@
+{
+  "name": "Sign Speak",
+  "description": "An AI-powered gesture recognition app that converts hand signs into English text, spoken voice, and Japanese translation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
